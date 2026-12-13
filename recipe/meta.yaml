@@ -4,7 +4,7 @@
 
 package:
   name: r-rcatch22
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -13,7 +13,7 @@ source:
   sha256: 37f7be24e8938d8c33b83571527317d324c2a93a32ca62da7167e62dbabd7aec
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
